@@ -10,6 +10,7 @@ services:
     volumes:
       - jenkins_lab_data:/var/jenkins_home
       - /var/run/docker.sock:/var/run/docker.sock
+      - /home/komal-tyt/Desktop/3 semestr/testir/testir_laba7/romulus:/var/jenkins_home/romulus:ro
     restart: unless-stopped
 
 volumes:
